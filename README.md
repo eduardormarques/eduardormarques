@@ -6,7 +6,7 @@
 
 Sou formado em Análise e Desenvolvimento de Sistemas pela UniCEUB (2025) e programo principalmente em Python e JavaScript. Gosto de pegar problema chato do dia a dia e transformar em ferramenta simples que funciona: foi assim que nasceram o painel de chamados, o analisador de fila e o planner financeiro que estão aqui embaixo.
 
-Também tenho uma formação completa em Inteligência Artificial e Machine Learning, que uso nos projetos de classificação de texto. No momento estou estudando Java com Spring Boot e Angular para ampliar meu repertório no backend e no frontend. Ainda não trabalhei profissionalmente com essas tecnologias, então prefiro deixar isso claro.
+Também fiz cursos de Inteligência Artificial e Machine Learning na Udemy, que uso nos projetos de classificação de texto. No momento estou estudando Java com Spring Boot e Angular para ampliar meu repertório no backend e no frontend. Ainda não trabalhei profissionalmente com essas tecnologias, então prefiro deixar isso claro.
 
 ## Com o que eu trabalho
 
@@ -34,7 +34,7 @@ Quase todos têm testes automatizados. Não é enfeite: já quebrei código meu 
 ## Formação
 
 - Análise e Desenvolvimento de Sistemas, UniCEUB (2025)
-- Formação Completa em Inteligência Artificial e Machine Learning
+- Cursos de Inteligência Artificial e Machine Learning — Udemy
 - ITIL 4 Foundation, HDI-SCA e Microsoft MD-102 (2025)
 
 ## Contato
