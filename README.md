@@ -1,41 +1,45 @@
-# Olá, eu sou o Eduardo Rodrigues Marques 👋
+# Eduardo Rodrigues Marques
 
-**Desenvolvedor Júnior / Trainee em transição do suporte técnico para o desenvolvimento de software** · Brasília, DF
+**Desenvolvedor Júnior** · Brasília, DF
 
-Sou recém-formado em **Análise e Desenvolvimento de Sistemas (UniCEUB, 2025)** e trabalho com suporte técnico em ambientes corporativos desde 2022 — hoje como **Técnico de Suporte N2**. Busco minha primeira oportunidade como desenvolvedor (trainee ou júnior, em Brasília/DF ou remoto).
+### Portfólio: [eduardormarques.github.io](https://eduardormarques.github.io/)
 
-Minha experiência em suporte é meu diferencial: conheço o usuário final, processos de TI baseados em ITIL, gestão de incidentes e como os sistemas são usados na prática. Agora estou transformando esse conhecimento em código, com projetos de estudo testados e documentados aqui no GitHub.
+Sou formado em Análise e Desenvolvimento de Sistemas pela UniCEUB (2025) e programo principalmente em Python e JavaScript. Gosto de pegar problema chato do dia a dia e transformar em ferramenta simples que funciona: foi assim que nasceram o painel de chamados, o analisador de fila e o planner financeiro que estão aqui embaixo.
 
-## 🛠️ Competências
+Também tenho uma formação completa em Inteligência Artificial e Machine Learning, que uso nos projetos de classificação de texto. No momento estou estudando Java com Spring Boot e Angular para ampliar meu repertório no backend e no frontend. Ainda não trabalhei profissionalmente com essas tecnologias, então prefiro deixar isso claro.
 
-- **Python** — automação, análise de dados e projetos com testes automatizados
-- **HTML, CSS e JavaScript** — páginas responsivas e aplicações web simples
-- **Inteligência Artificial / Machine Learning** — formação completa, projetos de classificação
-- **Suporte e processos** — ITIL, gestão de chamados, diagnóstico de incidentes
-- 📚 **Estudando atualmente:** Java, Spring Framework, Angular e JPA *(ainda sem experiência profissional nessas tecnologias)*
+## Com o que eu trabalho
 
-## 🎓 Formação e certificações
+- **Python**: automação, scripts de análise e testes com `unittest`
+- **JavaScript, HTML e CSS**: páginas responsivas e aplicações que rodam no navegador, sem depender de framework para tudo
+- **TypeScript e React**: usados no MedNet, meu projeto mais completo
+- **Node e Express**: APIs REST com autenticação JWT, também no MedNet
+- **IA e Machine Learning**: classificação de texto e pré-processamento
+- **Estudando**: Java, Spring Framework, Angular e JPA
 
-- Análise e Desenvolvimento de Sistemas — UniCEUB (2025)
-- ITIL 4 Foundation · HDI-SCA · Microsoft MD-102 (2025)
-- Formação Completa em Inteligência Artificial e Machine Learning
+## Projetos
 
-## 🚀 Projetos em destaque
-
-Todos são projetos de estudo, com README completo, pastas organizadas e testes automatizados.
-
-| Projeto | O que faz | Tecnologias |
+| Projeto | Resumo | Stack |
 |---|---|---|
-| [MedNet](https://github.com/eduardormarques/MedNet) | Marketplace de farmácias: catálogo, receitas, pedidos e entrega | TypeScript, React, Express, Prisma |
-| [Painel de Chamados](https://github.com/eduardormarques/painel-chamados) | Registro e acompanhamento de tickets de suporte no navegador | HTML, CSS, JavaScript |
-| [Analisador de Chamados](https://github.com/eduardormarques/analisador-chamados-python) | Resumo de fila de suporte por categoria e prioridade | Python |
-| [Classificador de Chamados](https://github.com/eduardormarques/classificador-chamados-ia) | Prevê a categoria de um chamado a partir da descrição | Python, IA/ML |
-| [Planner Financeiro](https://github.com/eduardormarques/Plannerfinanceiro) | Receitas, despesas, categorias e saldo do mês | HTML, CSS, JavaScript |
-| [Flappy Bird](https://github.com/eduardormarques/Flappy_Birdy-) | Jogo jogável no navegador, com recorde salvo | HTML Canvas, JavaScript |
-| [Landing Page Pessoal](https://github.com/eduardormarques/landing-page-html-css) | Página de apresentação profissional responsiva | HTML, CSS |
+| [MedNet](https://github.com/eduardormarques/MedNet) | Marketplace de farmácias com catálogo, receitas, pedidos e entrega | TypeScript, React, Express, Prisma |
+| [Painel de Chamados](https://github.com/eduardormarques/painel-chamados) | Cadastro e acompanhamento de chamados no navegador | HTML, CSS, JavaScript |
+| [Analisador de Chamados](https://github.com/eduardormarques/analisador-chamados-python) | Resumo de uma fila por categoria, prioridade e itens críticos | Python |
+| [Classificador de Chamados](https://github.com/eduardormarques/classificador-chamados-ia) | Sugere a categoria de um chamado a partir da descrição | Python |
+| [Planner Financeiro](https://github.com/eduardormarques/Plannerfinanceiro) | Receitas, despesas e saldo do mês, salvo no navegador | HTML, CSS, JavaScript |
+| [Flappy Bird](https://github.com/eduardormarques/Flappy_Birdy-) | O jogo clássico em canvas, com recorde salvo | JavaScript, Canvas |
+| [Landing Page](https://github.com/eduardormarques/landing-page-html-css) | Página pessoal responsiva, só HTML e CSS | HTML, CSS |
 
-## 📫 Contato
+Quase todos têm testes automatizados. Não é enfeite: já quebrei código meu mais de uma vez mexendo em coisa que parecia simples, e os testes são o que me dá coragem de refatorar.
 
-- **E-mail:** eduardowork022381@gmail.com
-- **LinkedIn:** [linkedin.com/in/eduardo-rodrigues-921935234](https://www.linkedin.com/in/eduardo-rodrigues-921935234)
-- **Localização:** Brasília, DF (aberto a trabalho remoto)
+## Formação
+
+- Análise e Desenvolvimento de Sistemas, UniCEUB (2025)
+- Formação Completa em Inteligência Artificial e Machine Learning
+- ITIL 4 Foundation, HDI-SCA e Microsoft MD-102 (2025)
+
+## Contato
+
+- Portfólio: [eduardormarques.github.io](https://eduardormarques.github.io/)
+- E-mail: eduardowork022381@gmail.com
+- LinkedIn: [linkedin.com/in/eduardo-rodrigues-921935234](https://www.linkedin.com/in/eduardo-rodrigues-921935234)
+- Brasília, DF. Aceito trabalho remoto.
