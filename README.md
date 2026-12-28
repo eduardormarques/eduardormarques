@@ -35,6 +35,8 @@ Quase todos têm testes automatizados. Não é enfeite: já quebrei código meu 
 
 - Análise e Desenvolvimento de Sistemas, UniCEUB (2025)
 - Cursos de Inteligência Artificial e Machine Learning — Udemy
+- HTML5 e CSS3 (partes 1 a 4), Flexbox e layouts responsivos e Formação Pratique HTML e CSS em projetos Web — Alura (2023)
+- SQL Server: introdução ao SQL e consultas avançadas — Alura (2022–2023)
 - ITIL 4 Foundation, HDI-SCA e Microsoft MD-102 (2025)
 
 ## Contato
